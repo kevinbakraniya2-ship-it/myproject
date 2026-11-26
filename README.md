@@ -1,3 +1,7 @@
+https://github.com/user-attachments/assets/772a0013-0eb3-4bba-95b4-a43a7d0f1624
+
+
+
 # 🌟 MyProject — Django Portfolio Website
 
 A sleek, full-featured **personal portfolio web app** built with Django. Showcase your projects with a stunning dark glassmorphism UI. Includes user authentication and full CRUD functionality.
@@ -12,10 +16,6 @@ A sleek, full-featured **personal portfolio web app** built with Django. Showcas
 ## ✨ Features
 
 - 🔐 **User Authentication** — Register, Login, Logout
-
-https://github.com/user-attachments/assets/772a0013-0eb3-4bba-95b4-a43a7d0f1624
-
-
 - 📁 **Project Management** — Add, Edit, Delete your portfolio projects
 - 🎨 **Dark Glassmorphism UI** — Modern, premium dark theme design
 - 📱 **Responsive Design** — Works on all screen sizes
